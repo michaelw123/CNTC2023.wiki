@@ -73,8 +73,12 @@ X：邀请或以上，
 35、 1m-1M-2m-？这时2m+1就是虚叫逼局，如果2m+1正好是应叫人的第一花色，则再加一，变成2m+2是虚叫逼局。解决了在1m 1H 2m后无法逼局的难题。例：1C-1H-2C后，这时应叫人叫2D是虚叫逼局。例1D-1S-2D后2H也是虚叫逼局。注意：仅对低花开叫使用。
 
 36、 1X 1M 2M：2M必须有四张支持或者三张有单缺。2M+1是问叫，回答也是加级：第一级是四张低限有单缺，可以继续加级问单缺何在；第两级是三张支持低的花色单缺；第三级是三张支持高的花色单缺；第四级是均型低限，这一级正好是3M。答3NT是4张均型非低限，choice of game。答4m是4张均型高限，所叫花色双张。
-37、 1C-2D/1D-3C= constructive raise
+
+37、 1C-2D/1D-3C= constructive raise. Fit Showing for Passed Hand 
+
 38、 1m -(X)- 后：2nt inverted minor。3m是弱牌，2-6，5+支持。2m是平加叫，5-9  4张 支持。1C-2D/1D-3C= constructive raise
+
+
 39、 1D-1M-3C （artificial GF），后	3D问 (或5+M, 或D or C配合，有满贯兴趣, 否则 3NT)。回答：
  3M=3张，如应叫人再叫3NT, 应是C/D满贯兴趣。开叫人应4D或4C描述自己的牌。
  3oM=5d-4+c, no 3M support 
