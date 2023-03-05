@@ -10,15 +10,18 @@ Welcome to the CNTC2023 wiki!
 3、1NT	(p) 	2C 	(x)  ?，
 XX=好的C，建议打。2D/2M = C有挡，正常的stayman答叫。Pass无挡。 应叫人 xx= re-stayman   
 	
-4、1NT 	(p)	2D/2H  (x) <br/>
-XX= max, bid suit 5，no fit to partners suit
-Pass无配合。 应叫人xx= re-transfer, 3M= invite, 4M= to play, 3NT= choice of game
-2H/S =有配合   应叫人3M= invite, 3oM= short anywhere, 4C RKC, 4D均型slam invitation
-5、右手2C是双高的处理办法：
-X：邀请或以上，
-2D：要打，
-2N：Lebensohl；3C /3D：C/D套邀请
-2H：C逼局；2S：D逼局   
+4、1NT 	(p)	2D/2H  (x) <BR/>
+XX= max, bid suit 5，no fit to partners suit<BR/>
+Pass无配合。 应叫人xx= re-transfer, 3M= invite, 4M= to play, 3NT= choice of game<BR/>
+2H/S =有配合   应叫人3M= invite, 3oM= short anywhere, 4C RKC, 4D均型slam invitation<BR/>
+
+5、右手2C是双高的处理办法：<BR/>
+X：邀请或以上，<BR/>
+2D：要打，<BR/>
+2N：Lebensohl；3C /3D：C/D套邀请<BR/>
+2H：C逼局；2S：D逼局   <BR/>
+
+
 6、 54高花逼局打Smolen (2C ask 2d then 3H or 3S); 54高花邀叫：5H4S, 2D transfer and 2s, 5S4H,   2C asking and then 2s. No Garbage stayman. 
 7、 1NT, MM 44 2c stayman, 43 gf 3c Modified puppet (see 8). 
 8、 1NT - 3C - 3D=no 5 card major, responder bids same as puppet
