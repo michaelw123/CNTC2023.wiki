@@ -23,11 +23,15 @@ X：邀请或以上，<BR/>
 
 
 6、 54高花逼局打Smolen (2C ask 2d then 3H or 3S); 54高花邀叫：5H4S, 2D transfer and 2s, 5S4H,   2C asking and then 2s. No Garbage stayman. 
+
 7、 1NT, MM 44 2c stayman, 43 gf 3c Modified puppet (see 8). 
+
 8、 1NT - 3C - 3D=no 5 card major, responder bids same as puppet
-9、 55高花，邀叫： transfer to 2H then 2S  
-    55高花，逼局or Slammish：1nt-2H-2S-3H  
+
+9、 55高花，邀叫： transfer to 2H then 2S  <BR/>
+    55高花，逼局or Slammish：1nt-2H-2S-3H  <BR/>
     1nt-4C Gerber.
+
 10、 同伴开1NT，当你拿着64高花时。好牌（满贯兴趣）：先2C 后smolen，3NT后再叫4阶低花单缺。坏牌（无满贯兴趣）：2c-2d后直接跳叫4d或4h转移（6张套的低一级）   
 
 11、 2NT开叫后打modified Stayman，54高花打Smolen，3S relay 到3NT，再叫低花是单套低花满贯兴趣，再叫高花是单缺花色，双低花满贯兴趣， 开叫方若在单缺花色上占点太重叫4NT 是无底花满贯兴趣，应叫方可PASS 或选5C， 开叫方可 PASS 或correct 到5D；若开叫方有满贯兴趣，叫5C/5D, 应叫方后续叫牌为延迟性的以C/D为将的自我RKC答叫。
@@ -37,35 +41,50 @@ X：邀请或以上，<BR/>
 13、 2NT -3NT是5S4H GF.
 
 14、 转移超级接受：高花时 2NT是4+ 支持，max。3M是4+ 支持15-16  
+
 15、 低花Stayman： 1NT, 2C, 2D 后3C / 3D Natural GF
+
 16、 2N 3c ask, 3H 后4C / 4D = optional minorwood
 
 我方开叫1高花后：
 
 17、 1M 2m 2NT 有额外牌力或者庄位好  
-18、 1M 2m 2M 不承诺六张，低限等待叫 
-19、 1M 2C，承诺2+C，开叫人再叫时一般当作4+张处理，但要考虑2张可能
-20、 1M 2D，承诺5+D
-21、 1M 2D/H 3C承诺55，高低都可能 
-22、 1M (X) ？：此时打转移叫：1NT转C，2C 转D，2D转2H， 到2M。RDBL is 11+。    3张支持的8+hcp，都先叫2M-1。开叫1H（X） 1S 是自然叫; 
-1M (X) 2nt=10-11, 4 card raise, 1M (X) 3M-1 = 7-9, 4 card raise. Other jump=fit showing
-23、 1M- 3M： 有局时6-8（含牌型点），无局时3-6（含牌型点）
-24、 1H-2S/1S-3H= mini-splinter，9-11，GF 未知单缺，relay问，l/m/h。
-25、 1H-3nt=3244, 1S-3nt-2344。 13-16 hcp
-26、 1M 是第三四家开叫或1M是争叫时，应叫人跳新花则是fit showing   
-27、 1M是争叫时, responder 1nt=9-11 no fit, 2nt = 4 card support, 10+; (1x)1M-3x=7-9, 4 card support, 2 level cuebid=3 card limit raise or good hand without fit.
-28、 1H/S-1NT-3C  (artificial GF)，后3D是问，回答如下：
-3H=4-5 C，3S= 4D，3NT=4H (when opening 1S)，4M单套高花强牌   
-29、 1M 2NT : 打simple JACOBY 
-30、 1M 3C/3D: Reverse Bergen (for unpassed hand)
-31、 Drury：	
-2C= 4张, 7-11。开叫人2D问：
- 答2M 7-9 4张，其余：10-11 4张。
-2D= 3张10-11。开叫人2NT问：
-答3M无单缺无extra。答4M无单缺有extra。新花：单缺
-2NT=5张，9 -10，有单缺。开叫人 3C是问单缺,按l/m/h。    
 
-我方开叫1低花后（1C 2+, 1D 4+）：
+18、 1M 2m 2M 不承诺六张，低限等待叫 
+
+19、 1M 2C，承诺2+C，开叫人再叫时一般当作4+张处理，但要考虑2张可能
+
+20、 1M 2D，承诺5+D
+
+21、 1M 2D/H 3C承诺55，高低都可能 
+
+22、 1M (X) ？：此时打转移叫：1NT转C，2C 转D，2D转2H， 到2M。RDBL is 11+。    3张支持的8+hcp，都先叫2M-1。开叫1H（X） 1S 是自然叫; <BR/>
+1M (X) 2nt=10-11, 4 card raise, 1M (X) 3M-1 = 7-9, 4 card raise. Other jump=fit showing
+
+23、 1M- 3M： 有局时6-8（含牌型点），无局时3-6（含牌型点）
+
+24、 1H-2S/1S-3H= mini-splinter，9-11，GF 未知单缺，relay问，l/m/h。
+
+25、 1H-3nt=3244, 1S-3nt-2344。 13-16 hcp
+
+26、 1M 是第三四家开叫或1M是争叫时，应叫人跳新花则是fit showing   
+
+27、 1M是争叫时, responder 1nt=9-11 no fit, 2nt = 4 card support, 10+; (1x)1M-3x=7-9, 4 card support, 2 level cuebid=3 card limit raise or good hand without fit.
+
+28、 1H/S-1NT-3C  (artificial GF)，后3D是问，回答如下：<BR/>
+3H=4-5 C，3S= 4D，3NT=4H (when opening 1S)，4M单套高花强牌   
+
+29、 1M 2NT : 打simple JACOBY 
+
+30、 1M 3C/3D: Reverse Bergen (for unpassed hand)
+
+31、 Drury：<BR/>
+2C= 4张, 7-11。开叫人2D问：<BR/>
+ 答2M 7-9 4张，其余：10-11 4张。<BR/>
+2D= 3张10-11。开叫人2NT问：<BR/>
+答3M无单缺无extra。答4M无单缺有extra。新花：单缺<BR/>
+2NT=5张，9 -10，有单缺。开叫人 3C是问单缺,按l/m/h。    <BR/>
+我方开叫1低花后（1C 2+, 1D 4+）：<BR/>
 
 32、 低花反加叫：1c-2c后2D：2-3C， 2H/ 2S：Stopper；2NT：低限均型，C4张。3C：低限非均型C4+；3D/3H /3S：非低限，所叫花色单缺；3NT：要打，通常是14点均型。1d-2d后以此类推。 1D-2D-3C natural
 
@@ -82,18 +101,22 @@ X：邀请或以上，<BR/>
 38、 1m -(X)- 后：2nt inverted minor。3m是弱牌，2-6，5+支持。2m是平加叫，5-9  4张 支持。1C-2D/1D-3C= constructive raise
 
 
-39、 1D-1M-3C （artificial GF），后	3D问 (或5+M, 或D or C配合，有满贯兴趣, 否则 3NT)。回答：
- 3M=3张，如应叫人再叫3NT, 应是C/D满贯兴趣。开叫人应4D或4C描述自己的牌。
- 3oM=5d-4+c, no 3M support 
- 3NT=6+D, no 3M support  
-40、 1C-1M-3D是单套C逼局。应叫人再叫3oM= checkback, promise 5 
-41、 1C 1D 打Walsh
-42、 1m (1NT) 2 om双高，2NT双低，2H/2S natural 
-43、 1m-1H-1NT 这个1NT：否认4张S    
-44、 1D-2C-？   2D= 5+D。2M= 4张，否认5张D，任意牌型。
-45、 1m-1S-2H-?  （逆叫后）2S 5+S, 6+。nonforcing  
+39、 1D-1M-3C （artificial GF），后	3D问 (或5+M, 或D or C配合，有满贯兴趣, 否则 3NT)。回答：<BR/>
+ 3M=3张，如应叫人再叫3NT, 应是C/D满贯兴趣。开叫人应4D或4C描述自己的牌。<BR/>
+ 3oM=5d-4+c, no 3M support <BR/>
+ 3NT=6+D, no 3M support  <BR/>
 
-竞叫：
+40、 1C-1M-3D是单套C逼局。应叫人再叫3oM= checkback, promise 5 
+
+41、 1C 1D 打Walsh
+
+42、 1m (1NT) 2 om双高，2NT双低，2H/2S natural 
+
+43、 1m-1H-1NT 这个1NT：否认4张S    
+
+44、 1D-2C-？   2D= 5+D。2M= 4张，否认5张D，任意牌型。
+
+45、 1m-1S-2H-?  （逆叫后）2S 5+S, 6+。nonforcing  
 
 46、 当支持性加倍还有时，2NT显示均型强牌邀局。当支持性加倍没有时，2NT是好坏2NT。
 
@@ -101,12 +124,13 @@ X：邀请或以上，<BR/>
 
 48、 支持性加倍和支持性再加倍(仅仅对高花)打到2H
 
-49、 对方开3NT（gambling），防守叫牌按敌方开弱1NT处理。具体如下：
+49、 对方开3NT（gambling），防守叫牌按敌方开弱1NT处理。具体如下：<BR/>
 X=惩罚，点多，通常均型或低花套； 4C=双高 55以上；4D=单高；4H/S=高花+低花。
 
 50、 二盖二强应叫，逼叫，11+， 若敌方2/1争叫后先X再叫8-10p。
 
 51、 （1D）1H （P）？这里一盖一逼叫一轮, 二盖一不逼叫。
+
 52、 （1D）2C （P）？这里二盖二逼叫一轮
 
 53、 在竞叫中从未叫过牌的人第一声加倍仅仅显示实力或t/o，再之后的加倍才是建议惩罚
@@ -119,47 +143,68 @@ X=惩罚，点多，通常均型或低花套； 4C=双高 55以上；4D=单高�
 55、 敌开1高花，平衡1NT 11-16，后面2C低限答高花，高限答2NT。X then 1nt= 17-19，加倍再叫2NT 20-21; 2nt=22+
 
 56、 对精确1D(0+ or 2+)开叫，2D双高 
+
 57、 对精确1C开叫，2C是自然叫，X是55双高。1NT是55双低。在1C-P-1D-？一样。
+
 58、 敌方开强1NT后，2C：双高；2D：单高；2H/2S：H/S+m；加倍：4高5低
+
 59、 敌方开弱1NT后，加倍改为：15+或者13+有好套。其他一样。
+
 60、 (1NT) 	2D= one major (Dbl)	 pass= no wish to bid，ReDbl= wish to bid
+
 61、 (1NT) 	pass	(pass) 	2D：单高，开叫牌力，2H/2S：单套，不够开叫牌力。
+
 62、 在1NT被惩罚加倍后逃叫采用DONT（对双方适用2C, C+ higher suit, 2D, D+ higher suit, 2H, H+S, 2S, S suit）。如果敌方加倍不是惩罚，则不启动DONT。
-63、 只要是在敌开叫阻击之后的第一口4C/4D，总是Leaping michael。对敌低花阻击叫后也打leaping michael。如果敌方开叫不是阻击，则不是。
-例如：(1S ) P  (3S)  ? 这里4C不是leaping Michael.  
+
+63、 只要是在敌开叫阻击之后的第一口4C/4D，总是Leaping michael。对敌低花阻击叫后也打leaping michael。如果敌方开叫不是阻击，则不是。<BR/>
+例如：(1S ) P  (3S)  ? 这里4C不是leaping Michael.  <BR/>
 例如：(2S ) P  (3S)  ? 这里4C就是leaping Michael.  
 
 64、 （1NT） 2D（P）2NT是有点的牌，问单套是哪个。答叫：3H/3S to play，差牌。3C/3D分别是H/S套，有余力的。
 
-65、 我方阻击开叫： 
-阻击开叫：无对有时3-9，可以很差，破坏为主。有对无时标准，同等局况中间。
-第三家阻击开叫 may wide range，3-13。
-同伴2D开叫后的2NT问叫的答叫：Ogust.  Suggestion: open 2D = 4-9 two majors
+65、 我方阻击开叫： <BR/>
+阻击开叫：无对有时3-9，可以很差，破坏为主。有对无时标准，同等局况中间。<BR/>
+第三家阻击开叫 may wide range，3-13。<BR/>
+同伴2D开叫后的2NT问叫的答叫：Ogust.  Suggestion: open 2D = 4-9 two majors<BR/>
 同伴2M开叫后2NT问叫的答叫： We play Standard easy Ogust 
 
 66、 阻击叫后4C问关键张，阻击花色是C时4D是问, 答叫是01122。后面1和2带Q. 
+
 67、 无对有时允许第一家好的10点开叫 
-68、 第四家开叫：在三家pass后，第四家开叫如下：
-2M= 6张10-12。 3M= 7张 10-12，型牌。 3m= 6张11-13 
-开1M后再叫2M=13-15。 开1M再跳3M：15-17。
+
+68、 第四家开叫：在三家pass后，第四家开叫如下：<BR/>
+2M= 6张10-12。 3M= 7张 10-12，型牌。 3m= 6张11-13 <BR/>
+开1M后再叫2M=13-15。 开1M再跳3M：15-17。<BR/>
 3rd/4th seat: open 3NT = hope to make (solid minors with most side suit stoppers)
 
-满贯叫牌：
+满贯叫牌：<BR/>
 69、 Optional minorwood低花问关键张，其后加一级是问Q，加二级是问K。
+
 70、 Voidwood答叫：04/1/2/3
-71、 RKC 有缺门时回答：
+
+71、 RKC 有缺门时回答：<BR/>
 0个key card, 不考虑缺门一说，直接叫第一级。 有useful空门时，S为将时答叫第五级5NT为偶数有缺门， 奇数则答缺门花色6x
+
 72、 non-serious 3NT，前提条件：1、双方已知GF；2、双方已知高花配合。3、敌方未插叫或加倍。叫3NT是低限，非最差的牌；叫4M低限最差的牌；4阶扣叫，额外牌力。
+
 73、 2C 2D 3H/3S: 5+D 4H or 4S
+
 74、 2C 2D是0+，Kokish on, 2H/2S: 5张两大  3C/3D：6张两大。其余的牌全部叫2D
 
-其他约定叫：
+其他约定叫：<BR/>
 75、 XYZ on after opp DBL；XYZ off after overcall。XYZ on to 2C for pass hand. 
+
 76、 Vs unusual 2NT, low to low, high to high  
+
 77、 敌方3H/3S阻击， 4H/4S 为双低强牌， 应叫方8+HCP 可4N 等待， 否则直接叫低花。敌方3H/3S阻击， 4N 为双低不强牌。
+
 78、 （1X）P （1Y）的争叫， 无局一盖一8+，二盖一10+，有局加两点，安全为原则，所叫套质量要好。
-More to discuss
+
+More to discuss<BR/>
 79、 bidding style, minimum requirement etc…
+
 80、 Lebensohl (2M)X-?
+
 81、 Follow-up bids over opps transfer bid / weak 1nt / 2D(multi) / Erken 2D…
+
 82、 Leaping Michael/Non-leaping Michael
