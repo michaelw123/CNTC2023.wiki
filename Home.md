@@ -10,7 +10,7 @@ Welcome to the CNTC2023 wiki!
 3、1NT	(p) 	2C 	(x)  ?，
 XX=好的C，建议打。2D/2M = C有挡，正常的stayman答叫。Pass无挡。 应叫人 xx= re-stayman   
 	
-4、1NT 	(p)	2D/2H  (x)
+4、1NT 	(p)	2D/2H  (x) <br/>
 XX= max, bid suit 5，no fit to partners suit
 Pass无配合。 应叫人xx= re-transfer, 3M= invite, 4M= to play, 3NT= choice of game
 2H/S =有配合   应叫人3M= invite, 3oM= short anywhere, 4C RKC, 4D均型slam invitation
