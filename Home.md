@@ -117,7 +117,9 @@ X：邀请或以上，<BR/>
 2D= 3张10-11。开叫人2NT问：<BR/>
 答3M无单缺无extra。答4M无单缺有extra。新花：单缺<BR/>
 2NT=5张，9 -10，有单缺。开叫人 3C是问单缺,按l/m/h。    <BR/>
-我方开叫1低花后（1C 2+, 1D 4+）：<BR/>
+
+
+# 我方开叫1低花后（1C 2+, 1D 4+）：<BR/>
 
 32、 低花反加叫：1c-2c后2D：2-3C， 2H/ 2S：Stopper；2NT：低限均型，C4张。3C：低限非均型C4+；3D/3H /3S：非低限，所叫花色单缺；3NT：要打，通常是14点均型。1d-2d后以此类推。 1D-2D-3C natural
 
@@ -233,7 +235,7 @@ X=惩罚，点多，通常均型或低花套； 4C=双高 55以上；4D=单高�
 
 78、 （1X）P （1Y）的争叫， 无局一盖一8+，二盖一10+，有局加两点，安全为原则，所叫套质量要好。
 
-More to discuss<BR/>
+# More to discuss<BR/>
 79、 bidding style, minimum requirement etc…
 
 80、 Lebensohl (2M)X-?
