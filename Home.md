@@ -1,7 +1,7 @@
 Welcome to the CNTC2023 wiki!
 
 
-我方开叫1NT或2NT后：
+# 我方开叫1NT或2NT后：
 
 1、1nt敌方争叫后，（2C/3C）后system on。均型牌优先加倍或redb 显示8+实力，逼叫到2NT。然后再寻配合。当敌插叫在3C以下（含），Texas 转移on；当敌方插叫高于3D（含），Texas转移off。2nt open (3C) transfer on
 
@@ -34,19 +34,52 @@ X：邀请或以上，<BR/>
 
 10、 同伴开1NT，当你拿着64高花时。好牌（满贯兴趣）：先2C 后smolen，3NT后再叫4阶低花单缺。坏牌（无满贯兴趣）：2c-2d后直接跳叫4d或4h转移（6张套的低一级）   
 
-11、 2NT开叫后打modified Stayman，54高花打Smolen，3S relay 到3NT，再叫低花是单套低花满贯兴趣，再叫高花是单缺花色，双低花满贯兴趣， 开叫方若在单缺花色上占点太重叫4NT 是无底花满贯兴趣，应叫方可PASS 或选5C， 开叫方可 PASS 或correct 到5D；若开叫方有满贯兴趣，叫5C/5D, 应叫方后续叫牌为延迟性的以C/D为将的自我RKC答叫。
-
-12、 2NT开叫后：3D转移到3H再叫3S显示55高花逼局，开叫人再叫4C/4D分别是HS配合。 
-
-13、 2NT -3NT是5S4H GF.
-
 14、 转移超级接受：高花时 2NT是4+ 支持，max。3M是4+ 支持15-16  
 
 15、 低花Stayman： 1NT, 2C, 2D 后3C / 3D Natural GF
 
 16、 2N 3c ask, 3H 后4C / 4D = optional minorwood
 
-我方开叫1高花后：
+# 2NT 开叫
+
+2nt-3c standard puppet <br/>
+2nt-3s-3nt, to play 3nt<br/>
+2nt-3nt, 5s 4h<br/>
+2nt -3d-3h-3s, 5h 4s<br/>
+
+应叫人单套六张低花<br/>
+2nt-3s-3nt-4c/4d, slam, minorwood<br/>
+
+应叫人6-4 高花<br/>
+2nt-3c-3nt-4d, shows 6h, 4s<br/>
+2nt-3c-3nt-4h, shows 4h, 6s<br/>
+
+应叫人5-5 高花满贯兴趣<br/>
+2NT-4C<br/>
+
+应叫人 5-5高花没有满贯兴趣，先转移<br/>
+2NT-3H-3S-4H. two majors<br/>
+
+应叫人双低花：<br/>
+
+5-5低花没有满贯兴趣：<br/>
+
+2nt 3s 3nt-5c, 搭档pass or correct<br/>
+
+5-5低花有满贯兴趣：<br/>
+
+2nt 3s 3nt 4h/4s: 所叫高花是单张，后续新花是扣叫<br/>
+
+4-4/4-5低花有满贯兴趣：<br/>
+
+2nt 4s, 4s这里相当于定量邀叫， 开叫人可以叫4nt, 表示低限没4张低花； 叫6NT接受满贯邀请； 叫6C/6D表示有4张低花，接受满贯邀请<br/>
+
+应叫人平均牌型，想打3nt, 用3S 接力到3nt<br/>
+2NT-3S-3NT<br/>
+
+
+
+# 我方开叫1高花后：
 
 17、 1M 2m 2NT 有额外牌力或者庄位好  
 
@@ -136,7 +169,7 @@ X=惩罚，点多，通常均型或低花套； 4C=双高 55以上；4D=单高�
 53、 在竞叫中从未叫过牌的人第一声加倍仅仅显示实力或t/o，再之后的加倍才是建议惩罚
 
 
-防守叫牌：
+# 防守叫牌：
 
 54、 (1H/1S) P (2H/2S) 2NT： 2nt=minors
 
@@ -162,7 +195,7 @@ X=惩罚，点多，通常均型或低花套； 4C=双高 55以上；4D=单高�
 
 64、 （1NT） 2D（P）2NT是有点的牌，问单套是哪个。答叫：3H/3S to play，差牌。3C/3D分别是H/S套，有余力的。
 
-65、 我方阻击开叫： <BR/>
+# 我方阻击开叫： <BR/>
 阻击开叫：无对有时3-9，可以很差，破坏为主。有对无时标准，同等局况中间。<BR/>
 第三家阻击开叫 may wide range，3-13。<BR/>
 同伴2D开叫后的2NT问叫的答叫：Ogust.  Suggestion: open 2D = 4-9 two majors<BR/>
@@ -177,7 +210,7 @@ X=惩罚，点多，通常均型或低花套； 4C=双高 55以上；4D=单高�
 开1M后再叫2M=13-15。 开1M再跳3M：15-17。<BR/>
 3rd/4th seat: open 3NT = hope to make (solid minors with most side suit stoppers)
 
-满贯叫牌：<BR/>
+# 满贯叫牌：<BR/>
 69、 Optional minorwood低花问关键张，其后加一级是问Q，加二级是问K。
 
 70、 Voidwood答叫：04/1/2/3
@@ -191,7 +224,7 @@ X=惩罚，点多，通常均型或低花套； 4C=双高 55以上；4D=单高�
 
 74、 2C 2D是0+，Kokish on, 2H/2S: 5张两大  3C/3D：6张两大。其余的牌全部叫2D
 
-其他约定叫：<BR/>
+# 其他约定叫：<BR/>
 75、 XYZ on after opp DBL；XYZ off after overcall。XYZ on to 2C for pass hand. 
 
 76、 Vs unusual 2NT, low to low, high to high  
