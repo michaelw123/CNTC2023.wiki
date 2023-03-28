@@ -1,7 +1,7 @@
 Welcome to the CNTC2023 wiki!
 
 
-# 我方开叫1NT或2NT后：
+# 我方开叫1NT
 
 1、1nt敌方争叫后，（2C/3C）后system on。均型牌优先加倍或redb 显示8+实力，逼叫到2NT。然后再寻配合。当敌插叫在3C以下（含），Texas 转移on；当敌方插叫高于3D（含），Texas转移off。2nt open (3C) transfer on
 
