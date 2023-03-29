@@ -299,6 +299,32 @@ Note:<br/>
 
 
 
+# 2♦ (Ekren) opening
+(5-10hcp, 54+ MM) 
+
+Pass = to play <br/>
+2♥/♠ = to play<br/>
+2NT = ask*<br/>
+3♣ = natural, not forcing<br/>
+3♦ = invitational with 3-3 in the majors<br/>
+3♥/♠ = preemptive, to play<br/>
+4♥/♠ = to play<br/>
+
+# 2♦ - 2NT 
+
+3♣ = any minimum (responder's 3♥/♠ rebid now indicates an invite)<br/>
+3♦ = 5-5 min<br/>
+3♥ = 4-5 max (creates game force)<br/>
+3♠ = 5-4 max (creates game force)<br/>
+3NT = 5-5 max <br/>
+
+# Defense against Ekren 2♦
+
+X: 13-15 balanced or 19+hcp any shape<br/>
+2M: natural<br/>
+2NT: 16-18 balanced<br/>
+3m: good 6+ minor<br/>
+
 
 
 
